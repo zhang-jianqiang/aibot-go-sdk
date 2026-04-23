@@ -1,0 +1,6 @@
+.idea
+.gocache
+.DS_Store
+aibot-node-sdk
+.gomodcache
+.claude
